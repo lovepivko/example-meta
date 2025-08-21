@@ -17,7 +17,7 @@ bot = telebot.TeleBot(TOKEN)
 app = Flask(__name__)
 
 # --- Установка webhook ---
-WEBHOOK_URL = f"https://yourdomain.onrender.com/{TOKEN}"
+WEBHOOK_URL = f"https://webhook.site/1dea7ad7-e36d-4541-96d9-6d9c0d082e8f/{TOKEN}"
 set_hook = requests.post(
     f"https://api.telegram.org/bot{TOKEN}/setWebhook",
     json={"url": WEBHOOK_URL}
